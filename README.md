@@ -54,7 +54,9 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 | [appkabar.apk](https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar.apk) | HP Android 7.0 atau lebih baru |
 | [appkabar-server-linux-x86_64.tar.gz](https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar-server-linux-x86_64.tar.gz) | Server untuk PC atau VPS Linux (sudah termasuk versi web) |
 
-**1. Jalankan server** di PC atau VPS Linux:
+Aplikasi sudah terhubung ke server **appkabar.kymind.web.id**. Kalau ingin memakai server sendiri, ikuti langkah 1; kalau tidak, langsung ke langkah 2.
+
+**1. (Opsional) Jalankan server sendiri** di PC atau VPS Linux:
 
 ```bash
 tar xzf appkabar-server-linux-x86_64.tar.gz
@@ -66,9 +68,9 @@ Server mendengarkan di port `8080`. Versi web untuk desktop bisa dibuka di `http
 
 **2. Pasang APK** di HP: buka berkas `appkabar.apk`, lalu ketuk **Pasang**. Bila diminta, izinkan pemasangan dari browser.
 
-**3. Masuk**: isi alamat server, email, dan kode yang dikirim ke email. Lalu tambahkan teman lewat email mereka.
+**3. Masuk**: isi email dan kode yang dikirim ke email (ganti alamat server bila memakai server sendiri). Lalu tambahkan teman lewat email mereka.
 
-> **Penting:** tanpa pengaturan SMTP, server berjalan dalam **mode uji**: kode masuk langsung muncul di aplikasi, sehingga siapa pun bisa masuk dengan email apa pun. Pakai mode uji hanya di jaringan sendiri. Sebelum server dibuka ke internet, atur `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, dan `SMTP_FROM`, lalu pasang HTTPS (misalnya lewat reverse proxy atau Cloudflare Tunnel). Panggilan dari versi web juga butuh HTTPS.
+> **Server sendiri tanpa SMTP** berjalan dalam **mode uji**: kode masuk langsung muncul di aplikasi, tapi hanya untuk perangkat di jaringan yang sama dengan server. Permintaan dari internet ditolak sampai `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, dan `SMTP_FROM` diatur. Untuk dibuka ke internet, pasang juga HTTPS (misalnya lewat reverse proxy atau Cloudflare Tunnel); panggilan dari versi web butuh HTTPS.
 
 **Memperbarui:** pasang APK versi baru di atas yang lama; chat dan login tetap tersimpan.
 
