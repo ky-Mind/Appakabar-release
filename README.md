@@ -54,7 +54,7 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 | [appkabar.apk](https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar.apk) | HP Android 7.0 atau lebih baru |
 | [appkabar-server-linux-x86_64.tar.gz](https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar-server-linux-x86_64.tar.gz) | Server untuk PC atau VPS Linux (sudah termasuk versi web) |
 
-Aplikasi sudah terhubung ke server **appkabar.kymind.web.id**. Kalau ingin memakai server sendiri, ikuti langkah 1; kalau tidak, langsung ke langkah 2.
+Aplikasi sudah terhubung ke server **appkabar.xianzing.my.id**. Kalau ingin memakai server sendiri, ikuti langkah 1; kalau tidak, langsung ke langkah 2.
 
 **1. (Opsional) Jalankan server sendiri** di PC atau VPS Linux:
 
@@ -68,7 +68,7 @@ Server mendengarkan di port `8080`. Versi web untuk desktop bisa dibuka di `http
 
 **2. Pasang APK** di HP: buka berkas `appkabar.apk`, lalu ketuk **Pasang**. Bila diminta, izinkan pemasangan dari browser.
 
-**3. Masuk**: isi email dan kode yang dikirim ke email (ganti alamat server bila memakai server sendiri). Lalu tambahkan teman lewat email mereka.
+**3. Masuk**: ketuk **Masuk dengan Google** atau isi email, lalu masukkan kode verifikasi yang dikirim ke email. (Memakai server sendiri? Tahan lama logo di layar masuk untuk mengganti alamat server.) Lalu tambahkan teman lewat email mereka.
 
 > **Server sendiri tanpa SMTP** berjalan dalam **mode uji**: kode masuk langsung muncul di aplikasi, tapi hanya untuk perangkat di jaringan yang sama dengan server. Permintaan dari internet ditolak sampai `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, dan `SMTP_FROM` diatur. Untuk dibuka ke internet, pasang juga HTTPS (misalnya lewat reverse proxy atau Cloudflare Tunnel); panggilan dari versi web butuh HTTPS.
 
