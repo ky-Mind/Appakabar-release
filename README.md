@@ -40,12 +40,17 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 - **Masuk dengan email**: kode masuk dikirim ke email, tanpa nomor telepon
 - **Tambah teman lewat email**, atau otomatis dari email di kontak HP yang sudah memakai appkabar
 - **Chat pribadi dan grup**: centang terkirim, diterima, dan dibaca, "sedang mengetik…", online dan terakhir dilihat
-- **Kirim apa saja**: foto, video, dokumen, musik, pesan suara (tahan untuk merekam), dan lokasi
-- **Kamera di dalam aplikasi**: ketuk untuk foto, tahan untuk video, flash, kamera depan/belakang, cubit untuk zoom, galeri terbaru
+- **Kirim apa saja**: foto, video, dokumen, musik, kontak, pesan suara (tahan untuk merekam), dan lokasi
+- **Galeri dan layar File di dalam aplikasi**: pilih banyak foto/video sekaligus, pratinjau semua sebelum dikirim
+- **Kamera di dalam aplikasi**: ketuk untuk foto, tahan untuk video (dengan timer), flash, balik kamera beranimasi, cubit untuk zoom
+- **Pemutar video**: ketuk di mana saja untuk jeda/putar, bilah geser dan waktu
 - **Balas, teruskan, salin, sematkan, dan hapus untuk semua**
 - **Status 24 jam**: teks berwarna, foto, atau video, lengkap dengan daftar yang sudah melihat
 - **Panggilan suara dan video** terenkripsi ujung ke ujung (WebRTC), layar penuh saat ada panggilan masuk
-- **Tab geser** Chat, Pembaruan, Panggilan, Setelan, plus **versi web** untuk desktop
+- **Privasi seperti WhatsApp**: atur siapa yang melihat terakhir dilihat, foto profil, info, dan status; matikan konfirmasi dibaca; blokir kontak
+- **Tema terang/gelap, wallpaper chat, ukuran huruf**, dan **bahasa Indonesia/English**
+- **Pembaruan dari dalam aplikasi**: notifikasi saat ada versi baru, unduh dan pasang tanpa membuka browser
+- **Tab geser** Chat, Pembaruan, Komunitas, Panggilan, plus **versi web** untuk desktop
 
 ## Unduh & pasang
 
@@ -72,7 +77,7 @@ Server mendengarkan di port `8080`. Versi web untuk desktop bisa dibuka di `http
 
 > **Server sendiri tanpa SMTP** berjalan dalam **mode uji**: kode masuk langsung muncul di aplikasi, tapi hanya untuk perangkat di jaringan yang sama dengan server. Permintaan dari internet ditolak sampai `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, dan `SMTP_FROM` diatur. Untuk dibuka ke internet, pasang juga HTTPS (misalnya lewat reverse proxy atau Cloudflare Tunnel); panggilan dari versi web butuh HTTPS.
 
-**Memperbarui:** pasang APK versi baru di atas yang lama; chat dan login tetap tersimpan.
+**Memperbarui:** mulai versi 3.4, appkabar memberi notifikasi saat ada versi baru. Ketuk **Perbarui**, izinkan "pasang dari sumber ini" sekali, lalu pembaruan diunduh dan dipasang dari dalam aplikasi. Bisa juga dicek di **Setelan > Pembaruan aplikasi**. Chat dan login tetap tersimpan. Google Play Protect tetap bisa memeriksa aplikasi; itu keputusan Google, bukan aplikasi.
 
 ## Izin aplikasi
 
