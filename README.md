@@ -1,0 +1,91 @@
+<p align="center">
+  <img src="docs/img/banner.png" alt="appkabar — chat ringan, cukup pakai email" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ky-Mind/AppKabar-release/releases/latest"><img src="https://img.shields.io/github/v/release/ky-Mind/AppKabar-release?style=for-the-badge&label=Unduh%20APK&color=0e1411&labelColor=aacc18&logo=android&logoColor=0e1411" alt="Unduh APK terbaru"></a>
+  <a href="https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar-server-linux-x86_64.tar.gz"><img src="https://img.shields.io/badge/Server-Linux%20x86__64-0e1411?style=for-the-badge&logo=linux&logoColor=white&labelColor=34470e" alt="Unduh server"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/APK-%C2%B1250%20KB-aacc18" alt="APK sekitar 250 KB">
+  <img src="https://img.shields.io/badge/Server-Rust-000000?logo=rust&logoColor=white" alt="Server Rust">
+  <img src="https://img.shields.io/badge/Login-Email-4285F4?logo=gmail&logoColor=white" alt="Login email">
+</p>
+
+**appkabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 250 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
+
+Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
+
+## Sekilas
+
+<p align="center">
+  <img src="docs/img/demo.gif" width="260" alt="Geser antar tab dan buka chat">
+</p>
+
+<p align="center">
+  <img src="docs/img/chat.png" width="200" alt="Daftar chat">
+  <img src="docs/img/percakapan.png" width="200" alt="Percakapan">
+  <img src="docs/img/status.png" width="200" alt="Status">
+</p>
+<p align="center">
+  <img src="docs/img/panggilan.png" width="200" alt="Riwayat panggilan">
+  <img src="docs/img/telepon.png" width="200" alt="Panggilan suara">
+  <img src="docs/img/izin.png" width="200" alt="Layar izin">
+</p>
+
+## Fitur
+
+- **Masuk dengan email**: kode masuk dikirim ke email, tanpa nomor telepon
+- **Tambah teman lewat email**, atau otomatis dari email di kontak HP yang sudah memakai appkabar
+- **Chat pribadi dan grup**: centang terkirim, diterima, dan dibaca, "sedang mengetik…", online dan terakhir dilihat
+- **Kirim apa saja**: foto, video, dokumen, musik, pesan suara (tahan untuk merekam), dan lokasi
+- **Kamera di dalam aplikasi**: ketuk untuk foto, tahan untuk video, flash, kamera depan/belakang, cubit untuk zoom, galeri terbaru
+- **Balas, teruskan, salin, sematkan, dan hapus untuk semua**
+- **Status 24 jam**: teks berwarna, foto, atau video, lengkap dengan daftar yang sudah melihat
+- **Panggilan suara dan video** terenkripsi ujung ke ujung (WebRTC), layar penuh saat ada panggilan masuk
+- **Tab geser** Chat, Pembaruan, Panggilan, Setelan, plus **versi web** untuk desktop
+
+## Unduh & pasang
+
+| Berkas | Untuk |
+|---|---|
+| [appkabar.apk](https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar.apk) | HP Android 7.0 atau lebih baru |
+| [appkabar-server-linux-x86_64.tar.gz](https://github.com/ky-Mind/AppKabar-release/releases/latest/download/appkabar-server-linux-x86_64.tar.gz) | Server untuk PC atau VPS Linux (sudah termasuk versi web) |
+
+**1. Jalankan server** di PC atau VPS Linux:
+
+```bash
+tar xzf appkabar-server-linux-x86_64.tar.gz
+cd appkabar-server
+./appkabar-server
+```
+
+Server mendengarkan di port `8080`. Versi web untuk desktop bisa dibuka di `http://<alamat-server>:8080`.
+
+**2. Pasang APK** di HP: buka berkas `appkabar.apk`, lalu ketuk **Pasang**. Bila diminta, izinkan pemasangan dari browser.
+
+**3. Masuk**: isi alamat server, email, dan kode yang dikirim ke email. Lalu tambahkan teman lewat email mereka.
+
+> **Penting:** tanpa pengaturan SMTP, server berjalan dalam **mode uji**: kode masuk langsung muncul di aplikasi, sehingga siapa pun bisa masuk dengan email apa pun. Pakai mode uji hanya di jaringan sendiri. Sebelum server dibuka ke internet, atur `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, dan `SMTP_FROM`, lalu pasang HTTPS (misalnya lewat reverse proxy atau Cloudflare Tunnel). Panggilan dari versi web juga butuh HTTPS.
+
+**Memperbarui:** pasang APK versi baru di atas yang lama; chat dan login tetap tersimpan.
+
+## Izin aplikasi
+
+Semua izin boleh ditolak; hanya fitur terkait yang tidak bisa dipakai.
+
+| Izin | Dipakai untuk |
+|---|---|
+| Notifikasi | Pesan, status, dan panggilan masuk |
+| Kontak | Menemukan teman dari email di kontak HP |
+| Kamera, Mikrofon | Foto, video, pesan suara, panggilan |
+| Foto dan video, Musik dan audio | Mengirim berkas dari HP |
+| Lokasi | Mengirim lokasi, hanya saat kamu menekan **Lokasi** |
+| Perangkat sekitar | Headset Bluetooth saat panggilan |
+| Telepon | Menandai kamu sibuk saat ada telepon biasa |
+
+---
+
+<p align="center"><sub>© KyMind · Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
