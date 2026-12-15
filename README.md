@@ -83,7 +83,7 @@ Server mendengarkan di port `8080`. Versi web untuk desktop bisa dibuka di `http
 
 **Memperbarui:** mulai versi 3.4, Appakabar memberi notifikasi saat ada versi baru. Ketuk **Perbarui**, izinkan "pasang dari sumber ini" sekali, lalu pembaruan diunduh dan dipasang dari dalam aplikasi. Bisa juga dicek di **Setelan > Pembaruan aplikasi**. Chat dan login tetap tersimpan. Google Play Protect tetap bisa memeriksa aplikasi; itu keputusan Google, bukan aplikasi.
 
-**Nama baru:** mulai versi 3.5, appkabar berganti nama menjadi **Appakabar**. HP yang memakai versi 3.4 tetap mendapat pembaruan ini lewat notifikasi, dan chat serta login tidak hilang.
+**Nama baru:** mulai versi 3.5 aplikasi ini bernama **Appakabar**. Chat dan login tetap tersimpan setelah pembaruan.
 
 ## Izin aplikasi
 
