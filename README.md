@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/ky-Mind/Appakabar-release/releases/latest"><img src="https://img.shields.io/github/v/release/ky-Mind/Appakabar-release?style=for-the-badge&label=Unduh%20APK&color=0e1411&labelColor=aacc18&logo=android&logoColor=0e1411" alt="Unduh APK terbaru"></a>
   <a href="https://github.com/ky-Mind/Appakabar-release/releases/latest/download/appakabar-server-linux-x86_64.tar.gz"><img src="https://img.shields.io/badge/Server-Linux%20x86__64-0e1411?style=for-the-badge&logo=linux&logoColor=white&labelColor=34470e" alt="Unduh server"></a>
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 <p align="center">
@@ -101,3 +102,7 @@ Semua izin boleh ditolak; hanya fitur terkait yang tidak bisa dipakai.
 ---
 
 <p align="center"><sub>© KyMind · Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
