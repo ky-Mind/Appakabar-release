@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/APK-%C2%B1250%20KB-aacc18" alt="APK sekitar 250 KB">
   <img src="https://img.shields.io/badge/Server-Rust-000000?logo=rust&logoColor=white" alt="Server Rust">
   <img src="https://img.shields.io/badge/Login-Email-4285F4?logo=gmail&logoColor=white" alt="Login email">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **appkabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 250 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
@@ -96,3 +97,7 @@ Semua izin boleh ditolak; hanya fitur terkait yang tidak bisa dipakai.
 ---
 
 <p align="center"><sub>© KyMind · Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
