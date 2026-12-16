@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <img src="https://img.shields.io/badge/APK-%C2%B1250%20KB-aacc18" alt="APK sekitar 550 KB">
+  <img src="https://img.shields.io/badge/APK-%C2%B1600%20KB-aacc18" alt="APK sekitar 600 KB">
   <img src="https://img.shields.io/badge/Server-Rust-000000?logo=rust&logoColor=white" alt="Server Rust">
   <img src="https://img.shields.io/badge/Login-Email-4285F4?logo=gmail&logoColor=white" alt="Login email">
 </p>
@@ -50,6 +50,7 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 - **Pemutar video**: ketuk di mana saja untuk jeda/putar, bilah geser dan waktu
 - **Balas, teruskan, salin, sematkan, dan hapus untuk semua**
 - **Status 24 jam**: teks berwarna, foto, atau video, lengkap dengan daftar yang sudah melihat
+- **Chat resmi Appakabar**: kabar pembaruan dan info penting dalam satu chat bercentang
 - **Panggilan suara dan video** terenkripsi ujung ke ujung (WebRTC), layar penuh saat ada panggilan masuk
 - **Privasi seperti WhatsApp**: atur siapa yang melihat terakhir dilihat, foto profil, info, dan status; matikan konfirmasi dibaca; blokir kontak
 - **Tema terang/gelap, wallpaper chat, ukuran huruf**, dan **bahasa Indonesia/English**
