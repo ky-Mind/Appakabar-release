@@ -10,12 +10,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <img src="https://img.shields.io/badge/APK-%C2%B1600%20KB-aacc18" alt="APK sekitar 600 KB">
+  <img src="https://img.shields.io/badge/APK-%C2%B1650%20KB-aacc18" alt="APK sekitar 650 KB">
   <img src="https://img.shields.io/badge/Server-Rust-000000?logo=rust&logoColor=white" alt="Server Rust">
   <img src="https://img.shields.io/badge/Login-Email-4285F4?logo=gmail&logoColor=white" alt="Login email">
 </p>
 
-**Appakabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 600 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
+**Appakabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 650 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
 
 Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 
@@ -40,7 +40,7 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 
 - **Masuk dengan email**: kode masuk dikirim ke email, tanpa nomor telepon
 - **Tambah teman lewat email**, atau otomatis dari email di kontak HP yang sudah memakai Appakabar
-- **Chat pribadi dan grup**: centang terkirim, diterima, dan dibaca, "sedang mengetik…", online dan terakhir dilihat (langsung offline begitu keluar aplikasi)
+- **Chat pribadi dan grup**: centang terkirim, diterima, dan dibaca, "sedang mengetik…", online dan terakhir dilihat (tetap online selama HP terhubung ke internet)
 - **Info pesan**: lihat kapan pesan diterima dan dibaca, di grup per anggota
 - **Notifikasi seperti WhatsApp**: foto pengirim, balas dan tandai dibaca langsung dari notifikasi, kartu panggilan Tolak/Jawab, dan pemberitahuan panggilan tak terjawab
 - **Hemat baterai**: saat aplikasi tidak dibuka, HP hanya dibangunkan untuk pesan atau panggilan baru
@@ -49,6 +49,9 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 - **Kamera di dalam aplikasi**: ketuk untuk foto, tahan untuk video (dengan timer), flash, balik kamera beranimasi, cubit untuk zoom
 - **Pemutar video**: ketuk di mana saja untuk jeda/putar, bilah geser dan waktu
 - **Balas, teruskan, salin, sematkan, dan hapus untuk semua**
+- **Pesan sementara, sekali lihat, catatan video, dan kunci chat**
+- **Grup lengkap**: sebut anggota dengan @, peran admin, izin anggota, dan tautan undangan
+- **Bagikan ke Appakabar** langsung dari Galeri dan aplikasi lain
 - **Status 24 jam**: teks berwarna, foto, atau video, lengkap dengan daftar yang sudah melihat
 - **Chat resmi Appakabar**: kabar pembaruan dan info penting dalam satu chat bercentang
 - **Panggilan suara dan video** terenkripsi ujung ke ujung (WebRTC), layar penuh saat ada panggilan masuk
