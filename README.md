@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Login-Email-4285F4?logo=gmail&logoColor=white" alt="Login email">
 </p>
 
-**Appakabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 550 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
+**Appakabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 600 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
 
 Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 
