@@ -4,18 +4,18 @@
 
 <p align="center">
   <a href="https://github.com/ky-Mind/Appakabar-release/releases/latest"><img src="https://img.shields.io/github/v/release/ky-Mind/Appakabar-release?style=for-the-badge&label=Unduh%20APK&color=0e1411&labelColor=aacc18&logo=android&logoColor=0e1411" alt="Unduh APK terbaru"></a>
-  <a href="https://github.com/ky-Mind/Appakabar-release/releases/latest/download/appakabar-server-linux-x86_64.tar.gz"><img src="https://img.shields.io/badge/Server-Linux%20x86__64-0e1411?style=for-the-badge&logo=linux&logoColor=white&labelColor=34470e" alt="Unduh server"></a>
+  <a href="https://github.com/ky-Mind/Appakabar-release/releases/download/v3.6.1/appakabar-server-linux-x86_64.tar.gz"><img src="https://img.shields.io/badge/Server-Linux%20x86__64-0e1411?style=for-the-badge&logo=linux&logoColor=white&labelColor=34470e" alt="Unduh server"></a>
   <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
-  <img src="https://img.shields.io/badge/APK-%C2%B1250%20KB-aacc18" alt="APK sekitar 250 KB">
+  <img src="https://img.shields.io/badge/APK-%C2%B1250%20KB-aacc18" alt="APK sekitar 550 KB">
   <img src="https://img.shields.io/badge/Server-Rust-000000?logo=rust&logoColor=white" alt="Server Rust">
   <img src="https://img.shields.io/badge/Login-Email-4285F4?logo=gmail&logoColor=white" alt="Login email">
 </p>
 
-**Appakabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 250 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
+**Appakabar** adalah aplikasi chat yang ringan, dibuat oleh **KyMind**. Bedanya dengan aplikasi chat lain: **kontak cukup ditambahkan lewat email**, tanpa nomor telepon. Aplikasinya ditulis native untuk Android, ukurannya hanya sekitar 550 KB, dan servernya bisa kamu jalankan sendiri di PC atau VPS.
 
 Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 
@@ -61,7 +61,7 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 | Berkas | Untuk |
 |---|---|
 | [appakabar.apk](https://github.com/ky-Mind/Appakabar-release/releases/latest/download/appakabar.apk) | HP Android 7.0 atau lebih baru |
-| [appakabar-server-linux-x86_64.tar.gz](https://github.com/ky-Mind/Appakabar-release/releases/latest/download/appakabar-server-linux-x86_64.tar.gz) | Server untuk PC atau VPS Linux (sudah termasuk versi web) |
+| [appakabar-server-linux-x86_64.tar.gz](https://github.com/ky-Mind/Appakabar-release/releases/download/v3.6.1/appakabar-server-linux-x86_64.tar.gz) | Server untuk PC atau VPS Linux (sudah termasuk versi web) |
 
 Aplikasi sudah terhubung ke server **appakabar.xianzing.my.id**. Kalau ingin memakai server sendiri, ikuti langkah 1; kalau tidak, langsung ke langkah 2.
 
