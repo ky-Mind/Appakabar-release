@@ -57,6 +57,7 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 - **Panggilan suara dan video** terenkripsi ujung ke ujung (WebRTC), layar penuh saat ada panggilan masuk, bisa mengecil saat membuka aplikasi lain, berbagi layar, dan beralih dari suara ke video
 - **Privasi seperti WhatsApp**: atur siapa yang melihat terakhir dilihat, foto profil, info, dan status; "Kontak saya kecuali…"; matikan konfirmasi dibaca; bisukan penelepon tak dikenal; blokir kontak
 - **Tema terang/gelap, wallpaper chat, ukuran huruf**, dan **bahasa Indonesia/English**
+- **Khusus versi web:** 8 warna tema, sampai 4 akun di satu browser, dan kode QR profil yang bisa dipindai kamera HP
 - **Pembaruan dari dalam aplikasi**: notifikasi saat ada versi baru, unduh dan pasang tanpa membuka browser
 - **Tab geser** Chat, Pembaruan, Komunitas, Panggilan, plus **versi web** untuk desktop
 
