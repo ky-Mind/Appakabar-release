@@ -26,10 +26,10 @@ Repo ini hanya berisi **berkas unduhan**. Kode sumbernya privat.
 </p>
 
 <p align="center">
-  <img src="docs/img/chat.png" width="180" alt="Daftar chat">
-  <img src="docs/img/percakapan.png" width="180" alt="Percakapan">
-  <img src="docs/img/status.png" width="180" alt="Status">
-  <img src="docs/img/percakapan-terang.png" width="180" alt="Tema terang">
+  <img src="docs/img/chat.png" width="155" alt="Daftar chat">
+  <img src="docs/img/percakapan.png" width="155" alt="Percakapan">
+  <img src="docs/img/status.png" width="155" alt="Status">
+  <img src="docs/img/percakapan-terang.png" width="155" alt="Tema terang">
 </p>
 <p align="center"><sub>Gambar diambil dari versi web. Aplikasi Android memakai warna yang sama, dengan sedikit perbedaan susunan.</sub></p>
 
