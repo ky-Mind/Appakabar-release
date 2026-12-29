@@ -1,4 +1,4 @@
-<img src="docs/img/banner.png" alt="Appakabar: chat ringan, cukup pakai email" width="100%">
+<img src="docs/img/sampul.png" alt="Appakabar: chat ringan, cukup pakai email" width="100%">
 
 Aplikasi chat dari KyMind. Cukup pakai email, tanpa nomor telepon.
 
