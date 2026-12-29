@@ -60,7 +60,8 @@ Repo ini berisi **berkas unduhan**. Kode sumber aplikasi Android sejak versi 3.1
 - **Khusus versi web:** 8 warna tema, sampai 4 akun di satu browser, dan kode QR profil yang bisa dipindai kamera HP
 - **Pembaruan di dalam aplikasi** (sejak 3.10.1): pemberitahuan versi baru, lalu unduh dan pasang dari Setelan > Pembaruan aplikasi
 - **Riwayat panggilan di dalam chat**: panggilan tak terjawab, ditolak, dan lamanya bicara; ketuk untuk menelepon lagi
-- **Masuk di web lewat QR**: pindai kode di layar komputer dari Setelan > Perangkat
+- **Masuk di web lewat QR**: pindai kode di layar komputer dari Setelan > Perangkat. Daftar perangkat berubah sendiri, dan perangkat yang dikeluarkan langsung kembali ke layar masuk
+- **Kartu QR profil**: pilih warna dan sampai 6 emoji, lalu bagikan atau pindai kode teman
 
 ## Unduh & pasang
 
