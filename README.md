@@ -4,12 +4,6 @@ Aplikasi chat dari KyMind. Cukup pakai email, tanpa nomor telepon.
 
 **[Unduh APK](https://github.com/ky-Mind/Appakabar-release/releases/latest/download/appakabar.apk)** · [Buka versi web](https://appakabar.xianzing.my.id/) · [Yang baru](https://github.com/ky-Mind/Appakabar-release/releases/latest)
 
-<p align="center">
-  <img src="docs/img/chat.png" width="30%" alt="Daftar chat">
-  <img src="docs/img/percakapan.png" width="30%" alt="Percakapan">
-  <img src="docs/img/percakapan-terang.png" width="30%" alt="Tema terang">
-</p>
-
 ## Fitur
 
 - Chat pribadi dan grup, foto, video, pesan suara, dan dokumen
