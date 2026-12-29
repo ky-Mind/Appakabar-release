@@ -53,11 +53,13 @@ Repo ini berisi **berkas unduhan**. Kode sumber aplikasi Android sejak versi 3.1
 - **Grup lengkap**: sebut anggota dengan @, peran admin, izin anggota, dan tautan undangan
 - **Bagikan ke Appakabar** langsung dari Galeri dan aplikasi lain
 - **Status 24 jam**: teks berwarna, foto, atau video, lengkap dengan daftar yang sudah melihat
-- **Chat resmi Appakabar**: kabar pembaruan dan info penting dalam satu chat bercentang
+- **Chat resmi Appakabar**: kabar pembaruan dan info penting dalam satu chat bercentang biru
 - **Panggilan suara dan video** terenkripsi ujung ke ujung (WebRTC), layar penuh saat ada panggilan masuk, bisa mengecil saat membuka aplikasi lain, berbagi layar, dan beralih dari suara ke video
 - **Privasi seperti WhatsApp**: atur siapa yang melihat terakhir dilihat, foto profil, info, dan status; "Kontak saya kecuali…"; matikan konfirmasi dibaca; bisukan penelepon tak dikenal; blokir kontak
 - **Tema terang/gelap, wallpaper chat, ukuran huruf**, dan **bahasa Indonesia/English**
 - **Khusus versi web:** 8 warna tema, sampai 4 akun di satu browser, dan kode QR profil yang bisa dipindai kamera HP
+- **Pembaruan di dalam aplikasi** (sejak 3.10.1): pemberitahuan versi baru, lalu unduh dan pasang dari Setelan > Pembaruan aplikasi
+- **Riwayat panggilan di dalam chat**: panggilan tak terjawab, ditolak, dan lamanya bicara; ketuk untuk menelepon lagi
 - **Masuk di web lewat QR**: pindai kode di layar komputer dari Setelan > Perangkat
 
 ## Unduh & pasang
@@ -74,7 +76,7 @@ Repo ini berisi **berkas unduhan**. Kode sumber aplikasi Android sejak versi 3.1
 
 **Notifikasi terlambat?** Izinkan notifikasi saat diminta. Di sebagian HP, "Mulai otomatis" untuk Appakabar perlu dinyalakan di setelan HP.
 
-**Memperbarui dari 3.9.11 atau sebelumnya:** ketuk **Perbarui** di aplikasi, atau pasang APK baru di atasnya. Setelah itu masuk sekali lagi dengan email. Chat tersimpan di server. Untuk versi setelah 3.10.0, unduh APK terbaru dari halaman ini.
+**Memperbarui dari 3.9.11 atau sebelumnya:** ketuk **Perbarui** di aplikasi, atau pasang APK baru di atasnya. Setelah itu masuk sekali lagi dengan email. Chat tersimpan di server. **Dari 3.10.0:** unduh APK terbaru dari halaman ini sekali lagi. Mulai 3.10.1, pembaruan berikutnya dipasang langsung dari dalam aplikasi.
 
 **Server lama:** [server Linux 3.6.1](https://github.com/ky-Mind/Appakabar-release/releases/tag/v3.6.1) untuk dijalankan sendiri masih bisa diunduh, tetapi tidak diperbarui lagi dan tidak punya fitur-fitur baru di atas.
 
@@ -89,6 +91,7 @@ Semua izin boleh ditolak; hanya fitur terkait yang tidak bisa dipakai.
 | Foto dan video, Musik dan audio | Mengirim berkas dari HP |
 | Lokasi | Mengirim lokasi, hanya saat kamu menekan **Lokasi** |
 | Perangkat sekitar | Headset Bluetooth saat panggilan |
+| Memasang aplikasi | Memasang pembaruan Appakabar dari dalam aplikasi |
 | Telepon | Menandai kamu sibuk saat ada telepon biasa |
 
 ---
