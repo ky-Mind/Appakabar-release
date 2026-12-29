@@ -62,6 +62,10 @@ Repo ini berisi **berkas unduhan**. Kode sumber aplikasi Android sejak versi 3.1
 - **Riwayat panggilan di dalam chat**: panggilan tak terjawab, ditolak, dan lamanya bicara; ketuk untuk menelepon lagi
 - **Masuk di web lewat QR**: pindai kode di layar komputer dari Setelan > Perangkat. Daftar perangkat berubah sendiri, dan perangkat yang dikeluarkan langsung kembali ke layar masuk
 - **Kartu QR profil**: pilih warna dan sampai 6 emoji, lalu bagikan atau pindai kode teman
+- **Editor AI** (sejak 3.10.5): perbaiki, terjemahkan, atau ubah gaya tulisan sebelum dikirim, dan terjemahkan pesan yang diterima; 10 kali sehari, atau 100 kali dengan Premium
+- **Pesan berformat kaya** (Premium): judul, tabel, daftar, dan "Buat dengan AI"
+- **Subscribe**: Premium, centang biru, atau keduanya dalam satu paket
+- **Cari emoji** dengan kata Indonesia atau Inggris, juga saran emoji saat mengetik
 
 ## Unduh & pasang
 
